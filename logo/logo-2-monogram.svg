@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 120">
+  <rect x="4" y="4" width="112" height="112" rx="26" fill="#14263d"/>
+  <g fill="none" stroke="#7cc33a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M28 30v60"/><path d="M28 64 54 36"/><path d="M40 52l18 38"/>
+    <path d="M66 90V40l13 20 13-20v50"/>
+  </g>
+  <text x="140" y="58" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#14263d">KvdM</text>
+  <text x="141" y="92" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="500" fill="#5c9a1b">VvE-Beheer</text>
+</svg>

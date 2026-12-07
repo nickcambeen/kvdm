@@ -97,6 +97,13 @@ textarea { min-height: 130px; resize: vertical; }
 .rij2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .klein { font-size: 14px; color: var(--inkt-zacht); }
 
+.status { padding: 12px 14px; border-radius: 10px; background: #e8f5ec; color: #14532d; font-weight: 600; }
+.status.fout { background: #fdecea; color: #8a1c12; }
+.verborgen { position: absolute; left: -9999px; }
+.belknop { display: none; position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 60; width: 58px; height: 58px; border-radius: 50%; background: var(--accent); color: #fff; align-items: center; justify-content: center; box-shadow: 0 6px 20px rgba(181,86,47,.45); }
+.belknop:hover { color: #fff; background: var(--accent-donker); }
+@media (max-width: 960px) { .belknop { display: flex; } }
+
 /* Footer */
 footer { background: var(--inkt); color: #c8d2df; padding: 50px 0 30px; font-size: 15px; }
 footer .wrap { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 30px; }
